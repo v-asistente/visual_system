@@ -27,6 +27,26 @@
       </div>
       <div class="hero-accent" aria-hidden="true"><div class="hero-ring"></div><div class="hero-ring second"></div><span>VS</span></div>
     </section>
+    <section class="carrusel-ofertas" aria-label="Ofertas">
+
+    <img class="oferta" src="assets/oferta1.webp"
+         alt="Primera promoción">
+
+    <img class="oferta" src="assets/oferta2.webp"
+         alt="Segunda promoción" hidden>
+
+    <img class="oferta" src="assets/oferta3.webp"
+         alt="Tercera promoción" hidden>
+
+    <button class="flecha anterior"
+            onclick="moverOferta(-1)"
+            aria-label="Oferta anterior">&#10094;</button>
+
+    <button class="flecha siguiente"
+            onclick="moverOferta(1)"
+            aria-label="Oferta siguiente">&#10095;</button>
+
+</section>
     <div class="catalog-layout">
       <aside class="sidebar" id="categorias">
         <div class="sidebar-heading"><h2>Categorías</h2><button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="category-nav">Ver <span aria-hidden="true">⌄</span></button></div>
