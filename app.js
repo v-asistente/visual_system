@@ -112,3 +112,20 @@ function detail() {
   card.append(copy);mount.append(crumb,card);
 }
 if(document.body.dataset.page==='catalogo')catalog();else if(document.body.dataset.page==='producto')detail();
+
+let ofertaActual = 0;
+
+function moverOferta(direccion) {
+
+    const ofertas = document.querySelectorAll(".oferta");
+
+    if (!ofertas.length) return;
+
+    ofertas[ofertaActual].hidden = true;
+
+    ofertaActual =
+        (ofertaActual + direccion + ofertas.length)
+        % ofertas.length;
+
+    ofertas[ofertaActual].hidden = false;
+}
