@@ -34,7 +34,7 @@ function createCard(product,cat) {
   link.append(photo(product,cat));
   const info=element('div','product-info');
   info.append(element('h3','product-name',product.nombre),element('p','product-code',product.codigo));
-  const cta=element('div','product-cta','Ver ficha técnica');
+  const cta=element('div','product-cta','Ver información');
   const arrow=element('span','', '→');arrow.setAttribute('aria-hidden','true');cta.append(arrow);
   info.append(cta);link.append(info);
   return link;
